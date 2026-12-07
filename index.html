@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — Rahnuma Drive:Pak Traffic Rule (BlueAppsBox)</title>
+    <meta name="description" content="Privacy Policy for Rahnuma Drive:Pak Traffic Rule (com.blueapppakdrive.mywebapp) by BlueAppsBox." />
+    <meta name="theme-color" content="#1D4ED8" />
+    <style>
+      :root {
+        --primary: #1D4ED8;
+        --primary-hover: #1E40AF;
+        --primary-soft: rgba(29, 78, 216, 0.08);
+        --primary-mid: rgba(29, 78, 216, 0.16);
+        --primary-border: rgba(29, 78, 216, 0.28);
+        --bg: #F5F7FB;
+        --surface: #FFFFFF;
+        --surface-alt: #EAF0FA;
+        --ink: #0F1A33;
+        --text: #1E2942;
+        --text-muted: #525E7A;
+        --border: #DCE2EE;
+        --warning-bg: rgba(217, 119, 6, 0.1);
+        --warning-border: rgba(217, 119, 6, 0.35);
+        --shadow: 0 2px 10px rgba(15, 26, 51, 0.05);
+      }
+
+      [data-theme="dark"] {
+        --primary: #60A5FA;
+        --primary-hover: #3B82F6;
+        --primary-soft: rgba(96, 165, 250, 0.16);
+        --primary-mid: rgba(96, 165, 250, 0.25);
+        --primary-border: rgba(147, 197, 253, 0.35);
+        --bg: #0D121D;
+        --surface: #141C2B;
+        --surface-alt: #1C273B;
+        --ink: #EFF6FF;
+        --text: #DCE6F7;
+        --text-muted: #96A7C7;
+        --border: #28354E;
+        --warning-bg: rgba(245, 158, 11, 0.14);
+        --warning-border: rgba(245, 158, 11, 0.38);
+        --shadow: 0 4px 18px rgba(0, 0, 0, 0.38);
+      }
+
+      *, *::before, *::after { box-sizing: border-box; }
+
+      html, body {
+        margin: 0;
+        padding: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        font-size: 16px;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      :focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+
+      h1, h2, h3 { margin: 0; color: var(--ink); line-height: 1.3; }
+      p { margin: 0; }
+
+      .topbar {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        background: var(--surface);
+        border-bottom: 1px solid var(--border);
+        padding: 14px 24px;
+      }
+
+      .topbar-inner {
+        max-width: 940px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 1.05rem;
+        font-weight: 700;
+        color: var(--ink);
+      }
+
+      .brand-icon {
+        width: 34px;
+        height: 34px;
+        border-radius: 9px;
+        background: var(--primary);
+        color: #FFFFFF;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 800;
+        font-size: 0.92rem;
+        flex-shrink: 0;
+      }
+
+      .topbar-actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        min-height: 40px;
+        padding: 8px 16px;
+        border-radius: 10px;
+        border: 1px solid var(--primary-border);
+        background: var(--primary-soft);
+        color: var(--primary);
+        font-size: 0.88rem;
+        font-weight: 600;
+        cursor: pointer;
+        white-space: nowrap;
+        transition: background-color 150ms ease, border-color 150ms ease, transform 120ms ease;
+      }
+
+      [data-theme="dark"] .btn { color: #93C5FD; }
+      .btn:hover { background: var(--primary-mid); border-color: var(--primary); }
+      .btn:active { transform: scale(0.98); }
+
+      .btn-primary {
+        background: var(--primary);
+        border-color: var(--primary);
+        color: #FFFFFF !important;
+      }
+
+      .btn-primary:hover { background: var(--primary-hover); }
+
+      .container {
+        max-width: 940px;
+        margin: 0 auto;
+        padding: 28px 24px 64px;
+      }
+
+      .policy-card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        padding: 30px;
+        box-shadow: var(--shadow);
+      }
+
+      .policy-header {
+        padding-bottom: 18px;
+        border-bottom: 1px solid var(--border);
+        margin-bottom: 22px;
+      }
+
+      .policy-header h1 {
+        font-size: clamp(1.45rem, 2.8vw, 2rem);
+        font-weight: 800;
+      }
+
+      .pkg-line {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 0.86rem;
+        color: var(--primary);
+        margin-top: 6px;
+        word-break: break-all;
+      }
+
+      [data-theme="dark"] .pkg-line { color: #93C5FD; }
+
+      .info-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+        margin-bottom: 22px;
+      }
+
+      .info-tile {
+        background: var(--surface-alt);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 14px 16px;
+      }
+
+      .info-label { font-size: 0.78rem; color: var(--text-muted); margin-bottom: 4px; }
+      .info-val { font-weight: 700; font-size: 0.94rem; color: var(--ink); word-break: break-word; }
+
+      .notice-box {
+        background: var(--warning-bg);
+        border: 1px solid var(--warning-border);
+        border-radius: 12px;
+        padding: 14px 18px;
+        margin-bottom: 24px;
+        font-size: 0.92rem;
+      }
+
+      .policy-sections { display: flex; flex-direction: column; gap: 18px; }
+
+      .policy-section {
+        padding-bottom: 18px;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .policy-section:last-child { padding-bottom: 0; border-bottom: none; }
+      .policy-section h2 { font-size: 1.06rem; margin-bottom: 8px; }
+      .policy-section p, .policy-section li { font-size: 0.95rem; color: var(--text-muted); }
+      .policy-section p + p { margin-top: 8px; }
+      .policy-section ul { margin: 8px 0 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; }
+
+      .footer {
+        margin-top: 26px;
+        text-align: center;
+        font-size: 0.84rem;
+        color: var(--text-muted);
+      }
+
+      .toast {
+        position: fixed;
+        bottom: 24px;
+        right: 24px;
+        background: var(--ink);
+        color: var(--bg);
+        padding: 12px 18px;
+        border-radius: 10px;
+        font-size: 0.88rem;
+        font-weight: 600;
+        box-shadow: var(--shadow);
+        opacity: 0;
+        transform: translateY(10px);
+        pointer-events: none;
+        transition: opacity 180ms ease, transform 180ms ease;
+        z-index: 40;
+      }
+
+      .toast.show { opacity: 1; transform: translateY(0); }
+
+      @media (max-width: 720px) {
+        .info-grid { grid-template-columns: 1fr; }
+        .container { padding: 18px 14px 48px; }
+        .policy-card { padding: 20px 18px; }
+      }
+
+      @media print {
+        .topbar, .no-print { display: none !important; }
+        body { background: #FFFFFF; color: #111111; }
+        .policy-card { border: none; box-shadow: none; padding: 0; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <span class="brand-icon" aria-hidden="true">RD</span>
+          <span>Rahnuma Drive — Privacy Policy</span>
+        </div>
+        <div class="topbar-actions">
+          <button type="button" class="btn" id="theme-toggle-btn">Night Mode</button>
+          <button type="button" class="btn" id="print-btn">Print / Save PDF</button>
+          <button type="button" class="btn btn-primary" id="copy-policy-btn">Copy Policy Text</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <article class="policy-card" id="policy-card">
+        <div class="policy-header">
+          <h1>Privacy Policy — Rahnuma Drive:Pak Traffic Rule</h1>
+          <div class="pkg-line">Package Name: com.blueapppakdrive.mywebapp</div>
+        </div>
+
+        <div class="info-grid">
+          <div class="info-tile">
+            <div class="info-label">Developer / Company</div>
+            <div class="info-val">BlueAppsBox</div>
+          </div>
+          <div class="info-tile">
+            <div class="info-label">Contact Email</div>
+            <div class="info-val">blueappsmanager@gmail.com</div>
+          </div>
+          <div class="info-tile">
+            <div class="info-label">Effective Date</div>
+            <div class="info-val">December 7, 2026</div>
+          </div>
+        </div>
+
+        <div class="notice-box">
+          <strong>Independent Educational App Notice:</strong> Rahnuma Drive:Pak Traffic Rule is published by <strong>BlueAppsBox</strong> as an independent driving education companion. It is NOT an official government service and is NOT affiliated with, sponsored by, or endorsed by DLIMS Punjab, Sindh/Islamabad/KP/Balochistan Traffic Police, National Highways &amp; Motorway Police (NHMP), or any government licensing authority.
+        </div>
+
+        <div class="policy-sections">
+          <section class="policy-section">
+            <h2>1. Application Scope &amp; Overview</h2>
+            <p>This Privacy Policy applies exclusively to <strong>Rahnuma Drive:Pak Traffic Rule</strong> (Package ID: <code>com.blueapppakdrive.mywebapp</code>), created and maintained by <strong>BlueAppsBox</strong>. The app offers bilingual (English and Urdu) driving theory lessons, Pakistan left-hand traffic rules, road signs, motorway safety guidance, and practice quizzes.</p>
+          </section>
+
+          <section class="policy-section">
+            <h2>2. Information We Do NOT Collect</h2>
+            <p>Rahnuma Drive:Pak Traffic Rule follows an offline-first, zero-collection design. BlueAppsBox does not require account sign-up and does not collect, sell, rent, or transmit personal information to external servers.</p>
+            <ul>
+              <li>No collection of CNIC numbers, passport numbers, driver license IDs, phone numbers, or email addresses inside the app.</li>
+              <li>No background GPS tracking, camera, microphone, contacts, SMS, or call-log permissions.</li>
+              <li>No behavioral advertising trackers or cross-app profiling SDKs.</li>
+            </ul>
+          </section>
+
+          <section class="policy-section">
+            <h2>3. Local Storage on Your Device</h2>
+            <p>Your optional learner display name, language preference (English or Urdu), light/night theme setting, completed lessons, quiz scores, mistake logs, bookmarks, and pre-drive checklist states are stored strictly locally on your device using browser/WebView local storage.</p>
+            <p>This local study data never leaves your phone and can be wiped anytime using the reset controls in Settings or by clearing application storage.</p>
+          </section>
+
+          <section class="policy-section">
+            <h2>4. Device Features &amp; External References</h2>
+            <p>Optional click/quiz audio feedback produces local WebAudio tones without recording audio. Tapping Share App triggers your device's standard share sheet.</p>
+            <p>The License Guide may include informational references to provincial DLIMS or NHMP public portals. Opening an external website requires an internet connection and is governed exclusively by that website’s own privacy policy.</p>
+          </section>
+
+          <section class="policy-section">
+            <h2>5. Children’s Privacy</h2>
+            <p>This app is an educational study guide intended for learner drivers of eligible licensing age. Because BlueAppsBox does not collect personal data from any user, no personal information from children under 13 (or the minimum legal age in your region) is ever collected or stored.</p>
+          </section>
+
+          <section class="policy-section">
+            <h2>6. Data Control &amp; Contact Information</h2>
+            <p>You hold complete control over your locally stored study progress. BlueAppsBox may update this Privacy Policy periodically with an updated Effective Date.</p>
+            <p>For privacy inquiries or Play Console support regarding <strong>Rahnuma Drive:Pak Traffic Rule</strong> (<code>com.blueapppakdrive.mywebapp</code>), contact <strong>BlueAppsBox</strong> at: <a href="mailto:blueappsmanager@gmail.com" style="color: inherit; font-weight: 700;">blueappsmanager@gmail.com</a></p>
+          </section>
+        </div>
+      </article>
+
+      <footer class="footer">
+        <p>© 2026 BlueAppsBox · Rahnuma Drive:Pak Traffic Rule (com.blueapppakdrive.mywebapp)</p>
+      </footer>
+    </main>
+
+    <div class="toast" id="toast" role="status"></div>
+
+    <script>
+      (function () {
+        const themeBtn = document.getElementById('theme-toggle-btn');
+        const printBtn = document.getElementById('print-btn');
+        const copyBtn = document.getElementById('copy-policy-btn');
+        const toastEl = document.getElementById('toast');
+
+        function showToast(msg) {
+          if (!toastEl) return;
+          toastEl.textContent = msg;
+          toastEl.classList.add('show');
+          clearTimeout(showToast._t);
+          showToast._t = setTimeout(function () {
+            toastEl.classList.remove('show');
+          }, 2400);
+        }
+
+        function copyText(text) {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              showToast('Privacy Policy copied to clipboard');
+            }).catch(function () {
+              fallbackCopy(text);
+            });
+          } else {
+            fallbackCopy(text);
+          }
+        }
+
+        function fallbackCopy(text) {
+          var ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try {
+            document.execCommand('copy');
+            showToast('Privacy Policy copied to clipboard');
+          } catch (_) {
+            showToast('Copy failed — please copy manually');
+          }
+          ta.remove();
+        }
+
+        if (themeBtn) {
+          themeBtn.addEventListener('click', function () {
+            var root = document.documentElement;
+            var isDark = root.getAttribute('data-theme') === 'dark';
+            root.setAttribute('data-theme', isDark ? 'light' : 'dark');
+            themeBtn.textContent = isDark ? 'Night Mode' : 'Light Mode';
+          });
+        }
+
+        if (printBtn) {
+          printBtn.addEventListener('click', function () {
+            window.print();
+          });
+        }
+
+        if (copyBtn) {
+          copyBtn.addEventListener('click', function () {
+            var card = document.getElementById('policy-card');
+            if (!card) return;
+            copyText(card.innerText.trim());
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>
